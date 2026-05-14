@@ -1,0 +1,13 @@
+tensorflow>=2.15
+scikit-learn>=1.4
+numpy>=1.26
+pandas>=2.2
+psycopg2-binary>=2.9
+twilio>=9.0
+streamlit>=1.35
+plotly>=5.20
+joblib>=1.4
+termcolor>=2.4
+python-dotenv>=1.0
+cachetools>=5.3
+
